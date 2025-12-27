@@ -8,7 +8,7 @@ Some important RXJS Operators
 * ConcatMap
 * ExhaustMap
 * WithLatestMap
-* ForkJoin 
+* ForkJoin
 * Zip
 
 ### **# 1) Merge (Combinational operator)**
