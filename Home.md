@@ -9,6 +9,7 @@ Some important RXJS Operators
 * ExhaustMap
 * WithLatestMap
 * ForkJoin 
+* Zip
 
 ### **# 1) Merge (Combinational operator)**
    It is a combinational operator that takes multiple observables and combines them into one observable that emits whenever any source emits value.
