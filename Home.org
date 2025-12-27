@@ -30,7 +30,7 @@ Error behaviour
     It subscribes to the first Observable, waits for it to complete, then subscribes to the next, and so on.
     Only one Observable is active at a time.
 
-_    Observable A -> Observable B -> Observable C_
+_ Observable A -> Observable B -> Observable C_
 
 _ concat(of(1,2),of(3,4)).subscribe((res)=>{_
 _console.log(res);_
