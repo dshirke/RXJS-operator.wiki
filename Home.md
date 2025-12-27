@@ -10,7 +10,7 @@ Some important RXJS Operators
 * WithLatestMap
 * ForkJoin 
 
-1) Merge (Combinational operator)
+**# 1) Merge (Combinational operator)**
    It is a combinational operator that takes multiple observables and combines them into one observable that emits whenever any source emits value.
 `
 merge($obs1,$obs2,$obs3).subscribe((res)=>{console.log(res)});
