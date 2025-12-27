@@ -1,7 +1,7 @@
 Welcome to the RXJS-operator wiki!
 Some important RXJS Operators
 * Merge (Combinational operator)
-* Concat
+* Concat (Combinational operator)
 * CombineLatest
 * MergeMap
 * SwitchMap
@@ -23,4 +23,16 @@ _output= 1 ,2 ,3 ,4_
 Error behaviour
 * errors immediately
 * unsubscribes from remaining streams
+
+**# 2) Concat (Combinational operator)**
+    It is a combinational operator that joins multiple Observables sequentially.
+    It subscribes to the first Observable, waits for it to complete, then subscribes to the next, and so on.
+    Only one Observable is active at a time.
+
+_    Observable A -> Observable B -> Observable C_
+
+_ concat(of(1,2),of(3,4)).subscribe((res)=>{_
+_console.log(res);_
+_});_
+_output= 1 ,2 ,3 ,4_
 
