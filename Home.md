@@ -12,7 +12,7 @@ Some important RXJS Operators
 * Zip
 
 ### **# 1) Merge (Combinational operator)**
-   It is a combinational operator that takes multiple observables and combines them into one observable that emits whenever any source emits value.
+It is a combinational operator that takes multiple observables and combines them into one observable that emits whenever any source emits value.
 
 _merge($obs1,$obs2,$obs3).subscribe((res)=>{console.log(res)});_
 
@@ -26,9 +26,9 @@ Error behaviour
 * unsubscribes from remaining streams
 
 ### **# 2) Concat (Combinational operator)**
-    It is a combinational operator that joins multiple Observables sequentially.
-    It subscribes to the first Observable, waits for it to complete, then subscribes to the next, and so on.
-    Only one Observable is active at a time.
+It is a combinational operator that joins multiple Observables sequentially.
+It subscribes to the first Observable, waits for it to complete, then subscribes to the next, and so on.
+Only one Observable is active at a time.
 
 _ Observable A -> Observable B -> Observable C_
 
@@ -38,7 +38,7 @@ _});_
 _output= 1 ,2 ,3 ,4_
 
 ### **# 3) CombineLatest (Combinational operator)**
-    It is a combinational operator that combines the latest emitted value from each observable and emits whenever any observable emits (after all have emitted once)
+It is a combinational operator that combines the latest emitted value from each observable and emits whenever any observable emits (after all have emitted once)
 
 Commonly can be used for
 * Forms(multiple inputs)
