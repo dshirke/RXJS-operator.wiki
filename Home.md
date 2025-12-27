@@ -20,3 +20,7 @@ _console.log(res);_
 _});_
 _output= 1 ,2 ,3 ,4_
 
+Error behaviour
+* errors immediately
+* unsubscribes from remaining streams
+
