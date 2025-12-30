@@ -82,3 +82,19 @@ _}).subscribe(({ user, settings }) => {_
 _});_
 
 **NOTE - IT EMITS ARRAY AND TAKES ARRAY**
+
+### **# 3) MergeMap (Higher order mapping operator)**
+
+MergeMap is a higher-order mapping operator that
+takes each value from a source variable
+maps it to a new observable
+subscribes to all of them immediately(in parallel)
+merges their output into one stream.
+
+When to use mergeMap
+1. When we want parallel execution
+1. order does not matter
+1. each value triggers asyn work
+1. high throughput is desired
+1. Http requests for list
+1. background tasks
