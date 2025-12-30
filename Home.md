@@ -3,7 +3,7 @@ Some important RXJS Operators
 * Merge (Combinational operator)
 * Concat (Combinational operator)
 * CombineLatest (Combinational operator)
-* MergeMap
+* MergeMap (Higher order mapping operator)
 * SwitchMap
 * ConcatMap
 * ExhaustMap
